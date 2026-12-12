@@ -34,3 +34,35 @@ python3 3_evaluate.py           # Computes metrics and 95% Bootstrap CIs
 - **LLM Decoding**: Deterministic greedy decoding (`temperature=0.0`).
 - **Bootstrap Resampling (Table 2)**: `seed=42` (`n_boot=1000` in `numpy.random.default_rng(42)`).
 - **Failure Case Sampling (Table 3)**: `random.seed(42)`.
+
+## 5. HW3 Additions
+
+HW3 extends HW2 following the Revision Plan in the HW2 paper.
+
+### 5.1 New conditions on Qwen2.5-3B (local, MLX)
+Adds `ko_native_2step` (Korean prompts in both steps), `en_direct_3shot`,
+and `ko_direct_3shot`, plus chrF scoring. Ground truth is read from
+`benchmark_100_clean.json` and is not re-translated.
+
+```bash
+python3 4_run_hw3_conditions.py   # writes experiment_results_hw3.json (resumable)
+python3 3_evaluate_hw3.py         # 8 conditions, chrF, bootstrap CIs, FP audit sample
+```
+
+### 5.2 Larger models (Google Colab, T4 GPU)
+Runs the same conditions on Qwen2.5-7B-Instruct (and Llama-3.1-8B-Instruct,
+pending gated access) with Hugging Face transformers. On a free T4 the
+7B/8B models do not fit in FP16, so 4-bit NF4 quantization is used and
+recorded in the `.meta.json` file next to each result file.
+
+```bash
+pip install transformers accelerate bitsandbytes
+python3 5_run_larger_models_colab.py --model qwen7b --preset full
+python3 6_evaluate_larger_models.py experiment_results_qwen7b.json
+```
+
+### 5.3 Soft-match audit
+`soft_match_audit_all_credited_slots.csv` lists every slot credited by the
+substring soft-match metric across the 8 conditions on Qwen2.5-3B
+(80 slots), manually labelled T (correct) or F (false positive):
+48 T / 32 F, i.e. a 40% false-positive rate among credited slots.

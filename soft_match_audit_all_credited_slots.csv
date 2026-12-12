@@ -1,0 +1,81 @@
+source,condition,id,slot,pred,gt,verdict
+targeted_30,en_direct_3shot,Person_Bio_10,object,ประเทศจีน,จีน,T
+targeted_30,ko_control_step,Person_Role_14,object,จังหวัด,จังหวัดยุทธนาบุรี,F
+targeted_30,th_direct,Person_Role_16,object,เวลส์,ทีมชาติเวลส์,F
+targeted_30,ko_direct_3shot,Person_Role_03,object,아이돔(IDOM)사,IDOM,T
+targeted_30,ko_direct_3shot,Org_Info_07,subject,AP 통신,AP,T
+targeted_30,ko_control_step,Org_Info_24,object,สำนักงานกระจายเสียงและvision แห่งประเทศไทย,ประเทศไทย,F
+targeted_30,ko_control_step,Person_Role_08,subject,สมาชิกของวงเรด벨벳 จอย,จอย,T
+targeted_30,ko_native_2step,Person_Bio_25,subject,ชอนจิน,ชอน,F
+targeted_30,ko_native_2step,Person_Role_08,subject,레드벨벳의 멤버 จอย,จอย,T
+targeted_30,ko_direct,Person_Role_03,object,아이돔(IDOM)사의 도시재생 전문가,IDOM,T
+targeted_30,en_pivot,Org_Info_21,object,ผู้พิการทางจิตใจและผู้สูงอายุที่อยู่คนเดียวในพื้นที่ภูเก็ต,ภูเก็ต,F
+targeted_30,th_direct,Person_Role_08,subject,จอย (Red Velvet),จอย,T
+targeted_30,en_direct_3shot,Org_Info_16,object,"สหรัฐอเมริกา, ฝรั่งเศส, สหราชอาณาจักร, เยอรมนี",สหรัฐอเมริกา,F
+targeted_30,en_direct_3shot,Person_Bio_17,subject,อัดดู,อัด,F
+targeted_30,ko_control_step,Person_Bio_15,object,สเวเดนพระเจ้า ( reign: 1125 ปี ~ ประมาณปี 1132 ) และพระเจ้าอันของเดนมาร์ก,เดนมาร์ก,F
+targeted_30,th_direct,Org_People_04,object,ทหารของกองทัพบก,ทหาร,T
+targeted_30,en_pivot,Person_Bio_13,object,วัฒนธรรมยุโรป,ยุโรป,F
+targeted_30,th_direct,Org_Info_04,object,ที่ทำการรัฐบาลประเทศตุรกี,ตุรกี,F
+targeted_30,en_direct,Person_Bio_02,object,1694∼1760,1694,F
+targeted_30,th_direct,Org_People_25,object,จัดการโดย 1953 ผู้ที่เคยเป็นผู้จัดการของ คิม จง จง,ผู้จัดการ,F
+targeted_30,ko_native_2step,Person_Role_05,object,‘จังหวัดจิรัลสถานการณ์และหน้าที่ของจังหวัดตำรวจจิรัล’,ตำรวจ,F
+targeted_30,en_pivot,Person_Role_14,object,จังหวัด,จังหวัดยุทธนาบุรี,F
+targeted_30,en_pivot,Person_Bio_05,object,การเลือกตั้งประธานาธิบดีของฝรั่งเศสในปี 2002,ฝรั่งเศส,F
+targeted_30,th_direct,Org_People_11,subject,การประชุมของผู้นำของประเทศและรัฐบาลท้องถิ่น,รัฐบาล,F
+targeted_30,en_pivot,Org_Info_24,object,สำนักงานกระจายเสียงแห่งประเทศไทย,ประเทศไทย,F
+targeted_30,en_direct_3shot,Person_Role_16,object,เวลส์,ทีมชาติเวลส์,F
+targeted_30,th_direct,Person_Bio_07,object,สมรภูมิระหว่างจีนและสหรัฐ,จีน,F
+targeted_30,en_pivot,Org_Info_07,object,สหรัฐอเมริกาข่าวกรอง,สหรัฐ,F
+targeted_30,en_direct_3shot,Person_Bio_07,object,จีน,จีน,T
+targeted_30,en_direct,Org_People_11,subject,ผู้นำของรัฐและรัฐบาลของภูมิภาคที่เข้าร่วม,รัฐบาล,F
+remaining_credited,en_pivot,Person_Bio_01,object,เกาหลีใต้เศรษฐonomy의 심장부,เกาหลี,F
+remaining_credited,ko_control_step,Person_Bio_01,object,หัวใจของเศรษฐกิจเกาหลี,เกาหลี,F
+remaining_credited,ko_direct_3shot,Person_Bio_02,object,1694∼1760,1694,F
+remaining_credited,en_direct_3shot,Person_Bio_09,object,อันทิโอเคีย,อันทิโอเค,T
+remaining_credited,en_direct_3shot,Person_Bio_11,object,ญี่ปุ่น,ญี่ปุ่น,T
+remaining_credited,en_direct_3shot,Person_Bio_12,object,ญี่ปุ่น,ญี่ปุ่น,T
+remaining_credited,en_pivot,Person_Bio_15,object,สเวเดนและวังกษัตริย์เดนมาร์ก,เดนมาร์ก,F
+remaining_credited,en_direct_3shot,Person_Bio_16,object,สหรัฐ,สหรัฐ,T
+remaining_credited,ko_control_step,Person_Bio_18,object,тайван,тайван,T
+remaining_credited,en_direct_3shot,Person_Bio_18,object,тайван,тайван,T
+remaining_credited,en_pivot,Person_Bio_24,object,เอกวาดอร์,เอกวาดอร์,T
+remaining_credited,en_direct_3shot,Person_Bio_24,object,เอกวาดอร์,เอกวาดอร์,T
+remaining_credited,en_direct_3shot,Person_Role_01,subject,เสี่ยง ศรีนวม,เสี่ยง ศรีนวม,T
+remaining_credited,en_direct_3shot,Person_Role_01,object,หุ้นสินทรัพย์,หุ้นสินทรัพย์,T
+remaining_credited,ko_direct_3shot,Person_Role_01,subject,เสี่ยง ศรีนวม,เสี่ยง ศรีนวม,T
+remaining_credited,ko_direct_3shot,Person_Role_01,object,หุ้นสินทรัพย์,หุ้นสินทรัพย์,T
+remaining_credited,en_direct_3shot,Person_Role_02,object,โค้ช,โค้ช,T
+remaining_credited,en_direct,Person_Role_03,object,IDOM,IDOM,T
+remaining_credited,th_direct,Person_Role_03,object,IDOM,IDOM,T
+remaining_credited,ko_control_step,Person_Role_03,object,เอิดอม (IDOM),IDOM,T
+remaining_credited,en_direct_3shot,Person_Role_07,object, comedian, comedian,T
+remaining_credited,en_pivot,Person_Role_08,subject,จอย,จอย,T
+remaining_credited,en_direct_3shot,Person_Role_08,subject,จอย รีดับเบิลเวฟ,จอย,T
+remaining_credited,en_direct_3shot,Person_Role_20,object, researcher, researcher,T
+remaining_credited,ko_control_step,Person_Role_23,object,ศูนย์เทคโนโลยีการเกษตร,ศูนย์เทคโนโลยีการเกษตร,T
+remaining_credited,en_pivot,Org_Info_01,subject,สำนักงานขนส่งกรุงเทพ,สำนักงานขนส่งกรุงเทพ,T
+remaining_credited,en_direct_3shot,Org_Info_01,subject,สำนักงานขนส่งกรุงเทพ,สำนักงานขนส่งกรุงเทพ,T
+remaining_credited,en_direct_3shot,Org_Info_01,object,กรุงเทพ,กรุงเทพ,T
+remaining_credited,en_direct_3shot,Org_Info_07,subject,AP 통신,AP,T
+remaining_credited,en_direct_3shot,Org_Info_07,object,สหรัฐ,สหรัฐ,T
+remaining_credited,th_direct,Org_Info_12,subject,ทีมฟุตบอลทีมชาติเกาหลีใต้,ทีมฟุตบอลทีมชาติ,T
+remaining_credited,en_pivot,Org_Info_12,subject,ทีมฟุตบอลทีมชาติเกาหลีใต้,ทีมฟุตบอลทีมชาติ,T
+remaining_credited,ko_control_step,Org_Info_12,subject,ทีมฟุตบอลทีมชาติเกาหลีใต้,ทีมฟุตบอลทีมชาติ,T
+remaining_credited,en_direct_3shot,Org_Info_13,object,สหรัฐ,สหรัฐ,T
+remaining_credited,ko_control_step,Org_Info_21,object,ผู้พิการทางจิตใจและผู้สูงอายุที่อยู่คนเดียวในพื้นที่ภูเก็ต,ภูเก็ต,F
+remaining_credited,th_direct,Org_Info_22,subject,KGET,KGET,T
+remaining_credited,th_direct,Org_Info_22,object,สหรัฐ,สหรัฐ,T
+remaining_credited,en_direct_3shot,Org_Info_22,object,สหรัฐ,สหรัฐ,T
+remaining_credited,ko_direct_3shot,Org_Info_22,subject,KGET,KGET,T
+remaining_credited,ko_direct_3shot,Org_People_06,subject,달콤커피,달콤커피,T
+remaining_credited,en_direct,Org_People_12,subject,ผู้แทนของสำนักงานเขต,สำนักงานเขต,F
+remaining_credited,en_pivot,Org_People_12,subject,สำนักงานเขตผู้บริหาร,สำนักงานเขต,F
+remaining_credited,en_pivot,Org_People_12,object,ประชาชนในเขต,ประชาชน,T
+remaining_credited,en_pivot,Org_People_19,object,ครอบครัวผู้เสียชีวิต,ครอบครัว,T
+remaining_credited,ko_control_step,Org_People_19,object,ครอบครัวผู้เสียชีวิต,ครอบครัว,T
+remaining_credited,th_direct,Org_People_22,object,แรงงาน,แรงงาน,T
+remaining_credited,en_pivot,Org_People_22,object,สำนักงานแรงงาน,แรงงาน,F
+remaining_credited,ko_native_2step,Org_People_22,object,แรงงานส่วนหนึ่ง,แรงงาน,F
+remaining_credited,th_direct,Org_People_24,subject,กองทัพทะเล,กองทัพ,F
+remaining_credited,ko_control_step,Org_People_25,object,คิวชัย เศวตร์พิทักษ์ ผู้จัดการท่าเตา역,ผู้จัดการ,F
