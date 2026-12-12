@@ -50,15 +50,17 @@ python3 3_evaluate_hw3.py         # 8 conditions, chrF, bootstrap CIs, FP audit 
 ```
 
 ### 5.2 Larger models (Google Colab, T4 GPU)
-Runs the same conditions on Qwen2.5-7B-Instruct (and Llama-3.1-8B-Instruct,
-pending gated access) with Hugging Face transformers. On a free T4 the
+Runs the same 8 conditions on Qwen2.5-7B-Instruct and
+Llama-3.1-8B-Instruct with Hugging Face transformers. On a free T4 the
 7B/8B models do not fit in FP16, so 4-bit NF4 quantization is used and
 recorded in the `.meta.json` file next to each result file.
 
 ```bash
 pip install transformers accelerate bitsandbytes
 python3 5_run_larger_models_colab.py --model qwen7b --preset full
+python3 5_run_larger_models_colab.py --model llama8b --preset full  # gated: HF licence + login first
 python3 6_evaluate_larger_models.py experiment_results_qwen7b.json
+python3 6_evaluate_larger_models.py experiment_results_llama8b.json
 ```
 
 ### 5.3 Soft-match audit

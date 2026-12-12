@@ -1,0 +1,26 @@
+{
+  "model_key": "llama8b",
+  "model_id": "meta-llama/Llama-3.1-8B-Instruct",
+  "preset": "full",
+  "conditions": [
+    "en_direct",
+    "ko_direct",
+    "th_direct",
+    "en_pivot",
+    "ko_control_step",
+    "ko_native_2step",
+    "en_direct_3shot",
+    "ko_direct_3shot"
+  ],
+  "precision_actually_used": "4bit",
+  "gpu_vram_gib": 14.6,
+  "decoding": "greedy (do_sample=False), max_new_tokens=128",
+  "bench_file": "benchmark_100_clean.json",
+  "n_items": 100,
+  "few_shot_exemplar_ids": [
+    "Person_Bio_01",
+    "Org_Info_01",
+    "Person_Role_01"
+  ],
+  "note": "Prompts copied verbatim from HW2/HW3 scripts; ground truth from benchmark_100_clean.json, not re-translated. Serving stack differs from HW2 (transformers/CUDA vs MLX)."
+}
